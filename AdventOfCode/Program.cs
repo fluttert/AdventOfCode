@@ -23,7 +23,8 @@ namespace AdventOfCode
             //aoc.Solve(new Year2023.Day06());
             //aoc.Solve(new Year2023.Day07());
             //aoc.Solve(new Year2023.Day08());
-            aoc.Solve(new Year2023.Day09());
+            //aoc.Solve(new Year2023.Day09());
+            aoc.Solve(new Year2023.Day10());
         }
 
         internal void Solved2022()
