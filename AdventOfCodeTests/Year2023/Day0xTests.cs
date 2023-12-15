@@ -5,7 +5,7 @@ namespace AdventOfCodeTests.Year2023
 {
     public class Day0xTests
     {
-        private readonly Day0x day = new ();
+        private readonly Day1x day = new ();
 
         [Fact]
         public void Part01Test1()
