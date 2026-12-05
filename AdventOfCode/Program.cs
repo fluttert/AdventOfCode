@@ -43,7 +43,10 @@ namespace AdventOfCode
             //aoc.Solve(new Year2023.Day05()); // don't run this, Part II is bruteforce
             //aoc.Solve(new Year2023.Day06());
             //aoc.Solve(new Year2023.Day07());
-            aoc.Solve(new Year2023.Day08());
+            //aoc.Solve(new Year2023.Day08());
+            //aoc.Solve(new Year2023.Day09());
+            //aoc.Solve(new Year2023.Day10());
+            aoc.Solve(new Year2023.Day11());
         }
 
         internal void Solved2022()

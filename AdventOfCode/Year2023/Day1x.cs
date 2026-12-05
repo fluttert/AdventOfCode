@@ -4,9 +4,9 @@ using System.Linq;
 
 namespace AdventOfCode.Year2023;
 
-public class Day0x : IAoC
+public class Day1x : IAoC
 {
-    // Puzzle can be found on: https://adventofcode.com/2023/day/x
+    // Puzzle can be found on: https://adventofcode.com/2023/day/1x
     public string SolvePart1(string input)
     {
         return "";
@@ -21,7 +21,7 @@ public class Day0x : IAoC
 
     public string GetInput()
     {
-        //return new Inputs.Year2023.Day0xInput().Input;
+        //return new Inputs.Year2023.Day1xInput().Input;
         return """
 testdata
 """;
